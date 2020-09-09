@@ -1,2 +1,4 @@
-[Talk](https://matrix.to/#/!pDqWQzftinOAzEYPzv:matrix.leudla.net?via=matrix.leudla.net)
+Welcome to box-lang, my first Jupyter Kernel. 
+
+[How to install Jupyter](Install_Jupyter)
 
